@@ -1,0 +1,42 @@
+.student-card {
+  text-align: center;       /* centers the text inside the box */
+  border: 2px solid black;  /* adds a black border */
+  padding: 10px;            /* space inside the border */
+  margin: 10px auto;        /* adds space outside and centers block horizontally */
+  width: 200px;             /* optional: set a fixed width */
+  border-radius: 8px;       /* optional: rounded corners */
+  background-color: #c096ff; /* optional: light gray background */
+}
+.gitna{
+  text-align: center;       /* centers the text inside the box */
+  border: 2px solid black;  /* adds a black border */
+  padding: 10px;            /* space inside the border */
+  margin: 20px auto;        /* adds space outside and centers block horizontally */
+  width: 250px;             /* optional: set a fixed width */
+  border-radius: 8px;       /* optional: rounded corners */
+  background-color: #63007b; /* optional: light gray background */
+
+}
+.colorss { 
+  text-align: center;       /* centers the text inside the box */
+  border: 2px solid rgb(77, 22, 22);  /* adds a black border */
+  padding: 10px;            /* space inside the border */
+  margin: 10px auto;        /* adds space outside and centers block horizontally */
+  width: 200px;             /* optional: set a fixed width */
+  border-radius: 8px;       /* optional: rounded corners */
+  background-color: #780050; /* optional: light gray background */
+
+}
+
+.footerss {
+  text-align: center;       /* centers the text inside the box */
+  border: 2px solid rgb(16, 11, 37);  /* adds a black border */
+  padding: 10px;            /* space inside the border */
+  margin: 10px auto;        /* adds space outside and centers block horizontally */
+  width: 200px;             /* optional: set a fixed width */
+  border-radius: 8px;       /* optional: rounded corners */
+  background-color: #5200cd; /* optional: light gray background */
+}
+.body {
+  text-align: center;  
+}
